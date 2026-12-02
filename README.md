@@ -114,38 +114,6 @@ I've been hosting Quadra for the past few months. It estimates an applicant's de
 
 ---
 
-<!-- 🚀 GAME DEVELOPMENT STUDIO COLLABORATION -->
-<!-- <div align="center">
-
-## 🎮 Game Development Studio Collaboration
-
-<table>
-<tr>
-<td align="center" valign="middle" width="100%">
-  <a href="YOUR_STUDIO_WEBSITE_LINK" style="display: inline-block; overflow: hidden;">
-      <img src="assets/HNG_logo.svg" alt="HYG Logo" width="140" height="140" style="object-fit: cover; transform: scale(2.5);" />
-  </a>
-  <br/>
-  <h3>🚀 Hypernerd Games</h3>
-  <p><em>An Independent Game Development Studio & Technology Team</em></p>
-</td>
-</tr>
-</table> -->
-
-<!-- > As the **Lead Core AI Software Engineer**, I architect the core technological infrastructure for the studio—building custom game engine components, driving AI-driven gameplay systems, managing secure database architectures, and safeguarding studio credentials and web platforms.
-
-<br/>
-
-| Core Domain | Responsibilities & Technical Contributions |
-| :--- | :--- |
-| **🤖 AI Software Engineering** | Designing and integrating intelligent AI models, complex NPC behaviors, and autonomous gameplay logic. |
-| **⚙️ Game Engine Development** | Architecting custom game engine modules, core graphics/physics pipelines, and developer tooling for production. |
-| **🌐 Web Platform Development** | Engineering, deploying, and maintaining high-performance studio web platforms with modern responsive interfaces. |
-| **🗄️ Database Architecture** | Designing, optimizing, and securing scalable databases for game state management, analytics, and user metrics. |
-| **🔐 Credentials & Security** | Overseeing cloud infrastructure, access control, credential management, and secure deployment pipelines. |
-
-</div> -->
-
 ## 💻 Tech Stack
 
 <div align="center">
