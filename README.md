@@ -62,7 +62,7 @@
 </td>
 
 <td align="center" valign="middle" width="33%">
-  <img src="" alt="Quadra Hub logo" width="140" />
+  <img src="assets/quadra-hub.svg" alt="Quadra Hub logo" width="140" />
   <br/><b>Quadra Hub</b>
 </td>
 
