@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    
+    <linearGradient id="osTopFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="50%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="osSideLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="65%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="osSideRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="65%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="osBottomFace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369a1" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+
+    
+    <radialGradient id="osDesktopBg" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#172554" />
+      <stop offset="60%" stop-color="#080d1a" />
+      <stop offset="100%" stop-color="#03050a" />
+    </radialGradient>
+
+    
+    <linearGradient id="osWinGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35" />
+    </linearGradient>
+
+    <filter id="osGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="osShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="6" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.88" />
+    </filter>
+  </defs>
+
+  
+  <polygon points="150,18 264,84 264,216 150,282 36,216 36,84" fill="#050811" stroke="#38bdf8" stroke-width="2" filter="url(#osGlow)" />
+
+  
+  <polygon points="150,22 260,86 212,114 150,78 88,114 40,86" fill="url(#osTopFace)" />
+  <polygon points="40,86 88,114 88,186 40,214" fill="url(#osSideLeft)" />
+  <polygon points="260,86 212,114 212,186 260,214" fill="url(#osSideRight)" />
+  <polygon points="40,214 88,186 150,222 212,186 260,214 150,278" fill="url(#osBottomFace)" />
+
+  
+  <g stroke="#bae6fd" stroke-width="1.2" opacity="0.75">
+    <line x1="150" y1="22" x2="150" y2="78" />
+    <line x1="40" y1="86" x2="88" y2="114" />
+    <line x1="260" y1="86" x2="212" y2="114" />
+  </g>
+  <g stroke="#020617" stroke-width="1.5" opacity="0.85">
+    <line x1="40" y1="214" x2="88" y2="186" />
+    <line x1="260" y1="214" x2="212" y2="186" />
+    <line x1="150" y1="222" x2="150" y2="278" />
+  </g>
+
+  
+  <polygon points="150,78 212,114 212,186 150,222 88,186 88,114" fill="url(#osDesktopBg)" stroke="#38bdf8" stroke-width="1.5" />
+
+  
+  <g filter="url(#osShadow)">
+    
+    <rect x="113" y="122" width="80" height="54" rx="6" fill="#0284c7" opacity="0.4" />
+
+    
+    <rect x="109" y="118" width="80" height="54" rx="6" fill="url(#osWinGlass)" stroke="#67e8f9" stroke-width="1.4" />
+
+    
+    <path d="M109,124 a6,6 0 0,1 6,-6 h68 a6,6 0 0,1 6,6 v6.5 h-80 z" fill="#0ea5e9" fill-opacity="0.35" />
+    <circle cx="118" cy="124.2" r="2.1" fill="#f87171" />
+    <circle cx="126" cy="124.2" r="2.1" fill="#fbbf24" />
+    <circle cx="134" cy="124.2" r="2.1" fill="#34d399" />
+
+    
+    <rect x="116" y="135" width="18" height="30" rx="2.5" fill="#0f172a" stroke="#38bdf8" stroke-width="0.8" opacity="0.9" />
+    <rect x="120" y="140" width="10" height="2.8" rx="1.4" fill="#67e8f9" />
+    <rect x="120" y="146.5" width="8" height="2.8" rx="1.4" fill="#38bdf8" opacity="0.7" />
+    <rect x="120" y="153" width="10" height="2.8" rx="1.4" fill="#818cf8" opacity="0.7" />
+
+    <rect x="139" y="135" width="43" height="17.5" rx="3" fill="#22d3ee" opacity="0.22" stroke="#67e8f9" stroke-width="0.9" />
+    <polygon points="154,148.5 160,139.5 166,148.5" fill="#67e8f9" opacity="0.85" />
+    <rect x="139" y="156.5" width="43" height="8.5" rx="2.5" fill="#1e293b" stroke="#38bdf8" stroke-width="0.8" />
+    <rect x="144" y="159.3" width="22" height="2.8" rx="1.4" fill="#38bdf8" />
+
+    
+    <rect x="116" y="178" width="68" height="13" rx="4.5" fill="#09111e" stroke="#67e8f9" stroke-width="1.2" />
+    <rect x="122" y="181.2" width="6.6" height="6.6" rx="1.8" fill="#38bdf8" />
+    <rect x="134" y="181.2" width="6.6" height="6.6" rx="1.8" fill="#22d3ee" />
+    <rect x="146.5" y="181.2" width="6.6" height="6.6" rx="1.8" fill="#818cf8" />
+    <rect x="159" y="181.2" width="6.6" height="6.6" rx="1.8" fill="#34d399" />
+    <circle cx="176" cy="184.5" r="2.1" fill="#bae6fd" />
+  </g>
+</svg>
