@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="prism1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="prism2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="prism3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="prism4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="prism5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+
+    <radialGradient id="nodeCyan" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </radialGradient>
+    <radialGradient id="nodePurple" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f5d0fe" />
+      <stop offset="45%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#581c87" />
+    </radialGradient>
+
+    <filter id="hubPrismGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="hubShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.9" />
+    </filter>
+  </defs>
+
+  
+  <polygon points="150,18 264,84 264,216 150,282 36,216 36,84" fill="#070913" stroke="#c084fc" stroke-width="2" filter="url(#hubPrismGlow)" />
+
+  
+  <polygon points="150,22 150,74 84,112 40,86" fill="url(#prism1)" />
+  <polygon points="150,22 117,48 84,112 40,86" fill="#e879f9" opacity="0.35" />
+  <polygon points="150,22 260,86 216,112 150,74" fill="url(#prism2)" />
+  <polygon points="150,22 205,67 216,112 150,74" fill="#7dd3fc" opacity="0.35" />
+  <polygon points="40,86 84,112 84,188 40,214" fill="url(#prism3)" />
+  <polygon points="40,86 62,150 84,188 40,214" fill="#1e1b4b" opacity="0.5" />
+  <polygon points="260,86 216,112 216,188 260,214" fill="url(#prism4)" />
+  <polygon points="260,86 238,150 216,112" fill="#38bdf8" opacity="0.25" />
+  <polygon points="40,214 84,188 150,226 150,278" fill="url(#prism5)" />
+  <polygon points="260,214 216,188 150,226 150,278" fill="#4c1d95" />
+
+  
+  <g stroke="#f0abfc" stroke-width="1.2" opacity="0.8">
+    <line x1="150" y1="22" x2="150" y2="74" />
+    <line x1="40" y1="86" x2="84" y2="112" />
+    <line x1="260" y1="86" x2="216" y2="112" />
+    <line x1="117" y1="48" x2="84" y2="112" />
+    <line x1="205" y1="67" x2="216" y2="112" />
+  </g>
+
+  
+  <polygon points="150,74 216,112 216,188 150,226 84,188 84,112" fill="#060811" stroke="#a855f7" stroke-width="1.5" />
+  <polyline points="85,187 85,113 150,75 215,113" fill="none" stroke="#000000" stroke-width="3" opacity="0.75" />
+
+  
+  <polygon points="150,101 193,126 193,174 150,199 107,174 107,126" fill="none" stroke="#a855f7" stroke-width="1" stroke-dasharray="4 3" opacity="0.65" />
+
+  
+  <g stroke-width="2.3" stroke-linecap="round">
+    <line x1="150" y1="150" x2="150" y2="101" stroke="#22d3ee" />
+    <line x1="150" y1="150" x2="193" y2="126" stroke="#c084fc" />
+    <line x1="150" y1="150" x2="193" y2="174" stroke="#38bdf8" />
+    <line x1="150" y1="150" x2="150" y2="199" stroke="#f472b6" />
+    <line x1="150" y1="150" x2="107" y2="174" stroke="#818cf8" />
+    <line x1="150" y1="150" x2="107" y2="126" stroke="#22d3ee" />
+  </g>
+
+  
+  <circle cx="150" cy="121" r="2.2" fill="#ffffff" />
+  <circle cx="174" cy="136" r="2.2" fill="#f0abfc" />
+  <circle cx="174" cy="164" r="2.2" fill="#7dd3fc" />
+  <circle cx="150" cy="179" r="2.2" fill="#f9a8d4" />
+  <circle cx="126" cy="164" r="2.2" fill="#a5b4fc" />
+  <circle cx="126" cy="136" r="2.2" fill="#67e8f9" />
+
+  
+  <g filter="url(#hubShadow)">
+    <circle cx="150" cy="101" r="6.5" fill="url(#nodeCyan)" />
+    <circle cx="193" cy="126" r="6.5" fill="url(#nodePurple)" />
+    <circle cx="193" cy="174" r="6.5" fill="url(#nodeCyan)" />
+    <circle cx="150" cy="199" r="6.5" fill="url(#nodePurple)" />
+    <circle cx="107" cy="174" r="6.5" fill="url(#nodeCyan)" />
+    <circle cx="107" cy="126" r="6.5" fill="url(#nodePurple)" />
+  </g>
+
+  
+  <g filter="url(#hubShadow)">
+    <polygon points="150,127 171,138.5 150,150 129,138.5" fill="#67e8f9" />
+    <polygon points="129,138.5 150,150 150,173.5 129,162" fill="#6366f1" />
+    <polygon points="171,138.5 150,150 150,173.5 171,162" fill="#312e81" />
+    <polyline points="129,138.5 150,150 171,138.5" fill="none" stroke="#ffffff" stroke-width="1.3" />
+    <line x1="150" y1="150" x2="150" y2="173.5" stroke="#a5f3fc" stroke-width="1.3" />
+  </g>
+</svg>
