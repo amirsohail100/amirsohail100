@@ -57,7 +57,7 @@
 
 <tr>
 <td align="center" valign="middle" width="33%">
-  <img src="" alt="Quadra OS logo" width="140" />
+  <img src="assets/quadra-os.svg" alt="Quadra OS logo" width="140" />
   <br/><b>Quadra OS</b>
 </td>
 
@@ -68,7 +68,7 @@
 
 <td align="center" valign="middle" width="33%">
   <a href="">
-    <img src="" alt="Quadra Code Lab logo" width="140" />
+    <img src="assets/quadra-code-lab.svg" alt="Quadra Code Lab logo" width="140" />
   </a>
   <br/><b>Quadra Code Lab</b>
 </td>
