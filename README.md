@@ -68,9 +68,9 @@
 
 <td align="center" valign="middle" width="33%">
   <a href="">
-    <img src="" alt="coming soon" width="140" />
+    <img src="" alt="Quadra Code Lab logo" width="140" />
   </a>
-  <br/><b>Coming Soon</b>
+  <br/><b>Quadra Code Lab</b>
 </td>
 </tr>
 
