@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    
+    <linearGradient id="labTopL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="labTopR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="60%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="labLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#065f46" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+    <linearGradient id="labRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#082f49" />
+    </linearGradient>
+    <linearGradient id="labBottom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    
+    <radialGradient id="labWell" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#112a25" />
+      <stop offset="65%" stop-color="#060f12" />
+      <stop offset="100%" stop-color="#020506" />
+    </radialGradient>
+
+    
+    <linearGradient id="labConsoleGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#091318" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.28" />
+    </linearGradient>
+
+    
+    <linearGradient id="flaskLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <filter id="labGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="lab3DShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="6" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.9" />
+    </filter>
+  </defs>
+
+  
+  <polygon points="150,18 264,84 264,216 150,282 36,216 36,84" fill="#04090b" stroke="#34d399" stroke-width="2" filter="url(#labGlow)" />
+
+  
+  <polygon points="150,22 150,74 84,112 40,86" fill="url(#labTopL)" />
+  <polygon points="150,22 260,86 216,112 150,74" fill="url(#labTopR)" />
+  <polygon points="40,86 84,112 84,188 40,214" fill="url(#labLeft)" />
+  <polygon points="260,86 216,112 216,188 260,214" fill="url(#labRight)" />
+  <polygon points="40,214 84,188 150,226 150,278" fill="url(#labBottom)" />
+  <polygon points="260,214 216,188 150,226 150,278" fill="#06283d" />
+
+  
+  <g stroke="#a7f3d0" stroke-width="1.3" opacity="0.8">
+    <line x1="150" y1="22" x2="150" y2="74" />
+    <line x1="40" y1="86" x2="84" y2="112" />
+    <line x1="260" y1="86" x2="216" y2="112" />
+  </g>
+  <g stroke="#020617" stroke-width="1.5" opacity="0.85">
+    <line x1="40" y1="214" x2="84" y2="188" />
+    <line x1="260" y1="214" x2="216" y2="188" />
+    <line x1="150" y1="226" x2="150" y2="278" />
+  </g>
+
+  
+  <polygon points="150,74 216,112 216,188 150,226 84,188 84,112" fill="url(#labWell)" stroke="#10b981" stroke-width="1.5" />
+  
+  <polyline points="85,187 85,113 150,75 215,113" fill="none" stroke="#000000" stroke-width="3" opacity="0.75" />
+
+  
+  <g stroke="#10b981" stroke-width="1" fill="none" opacity="0.45">
+    <polyline points="96,120 112,120 118,126" />
+    <polyline points="204,120 188,120 182,126" />
+    <polyline points="96,180 114,180 120,174" />
+    <polyline points="204,180 186,180 180,174" />
+  </g>
+
+  
+  <g filter="url(#lab3DShadow)">
+    
+    <rect x="146" y="84" width="8" height="8" rx="1.5" fill="#d1fae5" stroke="#34d399" stroke-width="1" />
+    <line x1="144" y1="84" x2="156" y2="84" stroke="#a7f3d0" stroke-width="1.5" stroke-linecap="round" />
+    
+    <polygon points="146,92 154,92 162,107 138,107" fill="#0f172a" stroke="#6ee7b7" stroke-width="1.3" stroke-linejoin="round" />
+    
+    <polygon points="143,99 157,99 160,106 140,106" fill="url(#flaskLiquid)" />
+    
+    <circle cx="148" cy="103" r="1.3" fill="#ffffff" />
+    <circle cx="153" cy="101.5" r="1" fill="#ecfeff" />
+  </g>
+
+  
+  <g filter="url(#lab3DShadow)">
+    
+    <rect x="108" y="116" width="88" height="62" rx="6" fill="#064e3b" opacity="0.55" />
+    
+    <rect x="104" y="112" width="88" height="62" rx="6" fill="url(#labConsoleGlass)" stroke="#34d399" stroke-width="1.4" />
+
+    
+    <line x1="104" y1="124" x2="192" y2="124" stroke="#10b981" stroke-width="1" opacity="0.7" />
+    <circle cx="113" cy="118" r="2.2" fill="#34d399" />
+    <circle cx="121" cy="118" r="2.2" fill="#22d3ee" />
+    <circle cx="129" cy="118" r="2.2" fill="#fbbf24" />
+    
+    <rect x="160" y="116" width="24" height="4" rx="2" fill="#10b981" opacity="0.8" />
+
+    
+    <polyline points="124,137 113,148 124,159" fill="none" stroke="#065f46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="122,135 111,146 122,157" fill="none" stroke="#6ee7b7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <line x1="133" y1="132" x2="126" y2="162" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
+
+    <polyline points="140,137 151,148 140,159" fill="none" stroke="#075985" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="138,135 149,146 138,157" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <rect x="158" y="133" width="24" height="3.2" rx="1.6" fill="#a7f3d0" opacity="0.9" />
+    <rect x="158" y="140" width="18" height="3.2" rx="1.6" fill="#38bdf8" opacity="0.85" />
+    <rect x="162" y="147" width="20" height="3.2" rx="1.6" fill="#34d399" opacity="0.8" />
+    <rect x="158" y="154" width="14" height="3.2" rx="1.6" fill="#67e8f9" opacity="0.75" />
+  </g>
+
+  
+  <g filter="url(#lab3DShadow)">
+    <rect x="118" y="183" width="64" height="11" rx="4" fill="#08141a" stroke="#22d3ee" stroke-width="1.2" />
+    
+    <rect x="122" y="187" width="38" height="3" rx="1.5" fill="#34d399" />
+    <circle cx="172" cy="188.5" r="2.2" fill="#22d3ee" />
+  </g>
+
+  
+  <circle cx="96" cy="120" r="2.2" fill="#34d399" />
+  <circle cx="204" cy="120" r="2.2" fill="#22d3ee" />
+  <circle cx="96" cy="180" r="2.2" fill="#22d3ee" />
+  <circle cx="204" cy="180" r="2.2" fill="#34d399" />
+</svg>
