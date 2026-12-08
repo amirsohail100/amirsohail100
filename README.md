@@ -57,7 +57,9 @@
 
 <tr>
 <td align="center" valign="middle" width="33%">
-  <img src="assets/quadra-os.svg" alt="Quadra OS logo" width="140" />
+  <a href="https://virtual-computer.onrender.com">
+    <img src="assets/quadra-os.svg" alt="Quadra OS logo" width="140" />
+  </a>
   <br/><b>Quadra OS</b>
 </td>
 
