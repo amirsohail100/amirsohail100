@@ -69,7 +69,7 @@
 </td>
 
 <td align="center" valign="middle" width="33%">
-  <a href="">
+  <a href="https://quadra-code-lab.onrender.com">
     <img src="assets/quadra-code-lab.svg" alt="Quadra Code Lab logo" width="140" />
   </a>
   <br/><b>Quadra Code Lab</b>
