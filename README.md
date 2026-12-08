@@ -43,7 +43,9 @@
 </td>
 
 <td align="center" valign="middle" width="33%">
-  <img src="assets/quadra-office.svg" alt="Quadra Office logo" width="140" />
+  <a href="">
+    <img src="assets/quadra-office.svg" alt="Quadra Office logo" width="140" />
+  </a>
   <br/><b>Quadra Office</b>
 </td>
 
@@ -64,8 +66,10 @@
 </td>
 
 <td align="center" valign="middle" width="33%">
-  <img src="assets/quadra-hub.svg" alt="Quadra Hub logo" width="140" />
+  <a href="">
+    <img src="assets/quadra-hub.svg" alt="Quadra Hub logo" width="140" />
   <br/><b>Quadra Hub</b>
+  </a>
 </td>
 
 <td align="center" valign="middle" width="33%">
