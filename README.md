@@ -24,7 +24,9 @@
 </td>
 
 <td align="center" valign="middle" width="33%">
-  <img src="assets/quadra-ai.svg" alt="Quadra AI logo" width="140" />
+  <a href="https://quadra-ai.onrender.com">
+    <img src="assets/quadra-ai.svg" alt="Quadra AI logo" width="140" />
+  </a>
   <br/><b>Quadra AI</b>
 </td>
 
@@ -38,7 +40,9 @@
 
 <tr>
 <td align="center" valign="middle" width="33%">
-  <img src="assets/quadra-engine.svg" alt="Quadra Engine logo" width="140" />
+  <a href="https://quadra-engine.onrender.com">
+    <img src="assets/quadra-engine.svg" alt="Quadra Engine logo" width="140" />
+  </a>
   <br/><b>Quadra Engine</b>
 </td>
 
@@ -50,7 +54,7 @@
 </td>
 
 <td align="center" valign="middle" width="33%">
-  <a href="https://quadra-pixel-studio.onrender.com">
+  <a href="https://quadra-flow.onrender.com">
     <img src="assets/quadra-flow.svg" alt="Quadra Flow" width="140" />
   </a>
   <br/><b>Quadra Flow</b>
