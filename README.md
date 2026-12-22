@@ -299,7 +299,7 @@ I've been hosting Quadra for the past few months. It estimates an applicant's de
 <a href="https://x.com/amirsohail2b"><img alt="X" src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" /></a>
 <br/>
 <a href="https://discord.gg/fgDx4yb6E"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" /></a>
-<a href="https://instagram.com/_amir_sohail100_"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/amir-sohail-ai"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
 <a href="https://quadra-studio.onrender.com"><img alt="Quadra Live" src="https://img.shields.io/badge/Quadra_Live-46E3B7?style=flat&logo=googlechrome&logoColor=white" /></a>
 
 <br/><br/>
