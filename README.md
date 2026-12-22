@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Amir Sohail 👋
+# Hi, I'm Amir Sohail 
 
 ### AI / ML Engineer · Agentic AI & GenAI Builder
 
