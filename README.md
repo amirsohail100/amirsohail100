@@ -73,8 +73,8 @@
 <td align="center" valign="middle" width="33%">
   <a href="https://quadra-hub.onrender.com">
     <img src="assets/quadra-hub.svg" alt="Quadra Hub logo" width="140" />
-  <br/><b>Quadra Hub</b>
   </a>
+  <br/><b>Quadra Hub</b>
 </td>
 
 <td align="center" valign="middle" width="33%">
