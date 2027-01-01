@@ -1,5 +1,15 @@
 <div align="center">
 
+<!-- 🎆 NEW-YEAR BLOCK 1 START · 8 Jan 2027 को हटाएँ -->
+
+## 🎆 Happy New Year 2027! 🎆
+
+![New Year](https://img.shields.io/badge/%F0%9F%8E%89_1_January-2027-FFB000?style=for-the-badge&labelColor=1a1a2e)
+
+✨ *New year, new models, new commits. Wishing you a great 2027!* ✨
+
+<!-- 🎆 NEW-YEAR BLOCK 1 END -->
+
 # Hi, I'm Amir Sohail 👋
 
 ### AI / ML Engineer · Agentic AI & GenAI Builder
@@ -102,6 +112,16 @@
 I've been hosting Quadra for the past few months. It estimates an applicant's default risk and explains the reasoning behind each verdict, built with a FastAPI backend and a UI served from the same server.
 
 ---
+
+<!-- 🎆 NEW-YEAR BLOCK 2 START · 8 Jan 2027 को हटाएँ -->
+## 🎯 My 2027 Goals
+
+- 🧠 Go deeper into **LLM fine-tuning** and **Vector DB** architectures
+- ☁️ Level up on **AWS, Kubernetes** and **CI/CD** pipelines
+- 🤝 Contribute more to open-source **GenAI** and **LangGraph** projects
+
+---
+<!-- 🎆 NEW-YEAR BLOCK 2 END -->
 
 ## 🔭 About Me
 
@@ -303,6 +323,14 @@ I've been hosting Quadra for the past few months. It estimates an applicant's de
 <a href="https://quadra-studio.onrender.com"><img alt="Quadra Live" src="https://img.shields.io/badge/Quadra_Live-46E3B7?style=flat&logo=googlechrome&logoColor=white" /></a>
 
 <br/><br/>
+
+<!-- 🎆 NEW-YEAR BLOCK 3 START · 8 Jan 2027 को हटाएँ -->
+
+🥂 **Happy New Year! Let's build something great in 2027.** 🚀
+
+<br/>
+
+<!-- 🎆 NEW-YEAR BLOCK 3 END -->
 
 <sub>Always happy to talk about projects, ideas and open-source contributions.</sub>
 
