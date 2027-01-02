@@ -4,7 +4,7 @@
 
 ## 🎆 Happy New Year 2027! 🎆
 
-![New Year](https://img.shields.io/badge/%F0%9F%8E%89_1_January-2027-FFB000?style=for-the-badge&labelColor=1a1a2e)
+![New Year](https://img.shields.io/badge/%F0%9F%8E%89_2_January-2027-FFB000?style=for-the-badge&labelColor=1a1a2e)
 
 ✨ *New year, new models, new commits. Wishing you a great 2027!* ✨
 
